@@ -1,0 +1,8 @@
+{
+  "key": "codex",
+  "label": "Codex CLI",
+  "shape": "markdown_append",
+  "path": "~/.codex/AGENTS.md",
+  "create": false,
+  "cli_check": "codex"
+}

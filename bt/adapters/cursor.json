@@ -1,0 +1,7 @@
+{
+  "key": "cursor",
+  "label": "Cursor",
+  "shape": "markdown_append",
+  "path": "~/.cursor/rules/baitianshi.mdc",
+  "create": false
+}

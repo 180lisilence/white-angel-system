@@ -1,0 +1,9 @@
+{
+  "key": "windsurf",
+  "label": "Windsurf",
+  "shape": "markdown_append",
+  "path": ".windsurfrules",
+  "create": true,
+  "install_check": "~/AppData/Local/Programs/Windsurf",
+  "verify_hint": "在 Windsurf 里发'天使救我'看是否只回一行"
+}

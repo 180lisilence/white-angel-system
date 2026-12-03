@@ -1,0 +1,9 @@
+{
+  "key": "cline",
+  "label": "Cline",
+  "shape": "markdown_append",
+  "path": "~/.clinerules",
+  "create": true,
+  "install_check": "~/.vscode/extensions",
+  "verify_hint": "在 Cline 里发'天使救我'看是否只回一行"
+}

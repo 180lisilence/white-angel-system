@@ -1,0 +1,8 @@
+{
+  "key": "claude",
+  "label": "Claude Code",
+  "shape": "markdown_append",
+  "path": "~/.claude/CLAUDE.md",
+  "create": false,
+  "cli_check": "claude"
+}

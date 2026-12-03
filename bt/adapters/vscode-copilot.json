@@ -1,0 +1,9 @@
+{
+  "key": "vscode-copilot",
+  "label": "VSCode Copilot",
+  "shape": "markdown_append",
+  "path": ".github/copilot-instructions.md",
+  "create": true,
+  "cli_check": "code",
+  "verify_hint": "在 VSCode 里打开 Copilot 聊天，发'天使救我'看是否只回一行"
+}

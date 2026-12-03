@@ -1,0 +1,8 @@
+{
+  "key": "opencode",
+  "label": "OpenCode",
+  "shape": "markdown_append",
+  "path": "~/.config/opencode/AGENTS.md",
+  "create": true,
+  "cli_check": "opencode"
+}

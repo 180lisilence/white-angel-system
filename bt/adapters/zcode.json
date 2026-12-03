@@ -1,0 +1,7 @@
+{
+  "key": "zcode",
+  "label": "ZCode",
+  "shape": "markdown_append",
+  "path": "~/.zcode/AGENTS.md",
+  "create": false
+}

@@ -1,0 +1,8 @@
+{
+  "key": "gemini",
+  "label": "Gemini CLI",
+  "shape": "markdown_append",
+  "path": "~/.gemini/GEMINI.md",
+  "create": true,
+  "cli_check": "gemini"
+}
