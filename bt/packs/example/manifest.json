@@ -1,0 +1,7 @@
+{
+  "id": "example",
+  "name": "示例能力包",
+  "description": "这是一个示例包，内容随便写3行",
+  "version": "1.0.0",
+  "files": ["extra.md"]
+}
